@@ -1,0 +1,36 @@
+[
+    {
+        "id": 1,
+        "date": "2026-12-04",
+        "description": "Lunch",
+        "amount": 300.0
+    },
+    {
+        "id": 3,
+        "date": "2026-12-04",
+        "description": "Pizza",
+        "amount": 250.0,
+        "category": "Food"
+    },
+    {
+        "id": 4,
+        "date": "2026-12-04",
+        "description": "Bus Ticket",
+        "amount": 50.0,
+        "category": "Travel"
+    },
+    {
+        "id": 5,
+        "date": "2026-12-04",
+        "description": "Pizza",
+        "amount": 250.0,
+        "category": "Food"
+    },
+    {
+        "id": 6,
+        "date": "2026-12-04",
+        "description": "Bus",
+        "amount": 50.0,
+        "category": "Travel"
+    }
+]
